@@ -327,7 +327,6 @@ function initTyping() {
       setTimeout(tick, 45);
     } else {
       el.textContent = cur.substring(0, ++ci);
-      sfx.type();
       if (ci === cur.length) { del = true; pause = true; }
       setTimeout(tick, 90);
     }
@@ -754,7 +753,7 @@ function initTerminal() {
     'contact.txt': [
       { t: '// contact.txt', c: 'accent-blue' },
       { t: 'Email  : karan.mahakur@email.com' },
-      { t: 'GitHub : github.com/karanmahakur' },
+      { t: 'GitHub : github.com/cain0508' },
       { t: 'Status : OPEN TO WORK ↗', c: 'success' },
     ],
     'secret.enc': [
@@ -856,8 +855,8 @@ function initTerminal() {
     contact: () => [
       { t: '[ CONTACT CHANNELS ]', c: 'accent-gold' },
       { t: '  ✉  Email  : karan.mahakur@email.com', c: 'accent-blue' },
-      { t: '  ⌥  GitHub : github.com/karanmahakur', c: 'accent-blue' },
-      { t: '  ◈  LinkedIn: linkedin.com/in/karanmahakur' },
+      { t: '  ⌥  GitHub : github.com/cain0508', c: 'accent-blue' },
+      { t: '  ◈  LinkedIn: linkedin.com/in/karan-mahakur-8o98' },
     ],
 
     hire: () => {
@@ -883,8 +882,8 @@ function initTerminal() {
 
     social: () => [
       { t: '[ SOCIAL LINKS ]', c: 'accent-gold' },
-      { t: '  GitHub   : github.com/karanmahakur', c: 'accent-blue' },
-      { t: '  LinkedIn : linkedin.com/in/karanmahakur', c: 'accent-blue' },
+      { t: '  GitHub   : github.com/cain0508', c: 'accent-blue' },
+      { t: '  LinkedIn : linkedin.com/in/karan-mahakur-8o98', c: 'accent-blue' },
       { t: '  Email    : karan.mahakur@email.com' },
     ],
 

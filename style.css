@@ -3073,6 +3073,28 @@ body.dev-mode .project-card {
   color: var(--text);
 }
 
+.contact-chip-link {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.contact-chip-link:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  box-shadow: 0 0 12px var(--gold-glow);
+  transform: translateY(-2px);
+}
+
+.contact-chip-link svg {
+  flex-shrink: 0;
+  opacity: 0.7;
+  transition: opacity var(--transition);
+}
+
+.contact-chip-link:hover svg {
+  opacity: 1;
+}
+
 /* =============================================
    FOOTER
    ============================================= */
